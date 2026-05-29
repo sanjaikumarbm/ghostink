@@ -1,33 +1,33 @@
-# GhostInk
+# 🕶️ GhostInk
 
 > Hide encrypted secrets inside plain text using invisible Unicode characters and password-based encryption.
 
 ---
 
-## 📖 About
+## 📖 About the Project
 
-GhostInk is a simple steganography project that hides encrypted secret messages inside normal-looking text using invisible Unicode characters.
+GhostInk is a lightweight steganography tool that hides encrypted secret messages inside normal-looking text using invisible Unicode characters.
 
-The hidden message cannot be seen normally and can only be extracted using the correct password.
+The hidden message cannot be seen visually and can only be revealed using the correct password.
 
 ---
 
 ## ✨ Features
 
-- Hide secret messages invisibly
-- Password-based AES encryption
-- Unicode zero-width steganography
-- Encode & decode support
-- Lightweight and fast
+- 🔐 Hide secret messages inside plain text  
+- 🧠 AES-256 password-based encryption  
+- 👻 Invisible Unicode (zero-width) steganography  
+- 🔄 Encode and decode messages  
+- ⚡ Fast and lightweight  
 
 ---
 
 ## 🛠 Technologies Used
 
-- Node.js
-- TypeScript
-- Crypto API
-- Unicode Zero Width Characters
+- Node.js  
+- TypeScript  
+- Crypto API (AES Encryption)  
+- Unicode Zero Width Characters  
 
 ---
 
@@ -42,6 +42,9 @@ ghostink/
 │   ├── decode.ts
 │   ├── crypto.ts
 │   └── unicode.ts
+│
+├── images/
+│   └── output.png
 │
 ├── package.json
 ├── README.md
@@ -60,7 +63,7 @@ npm install
 
 ---
 
-## ▶ Run Project
+## ▶️ Usage
 
 ### Encode Secret
 
@@ -76,46 +79,46 @@ npm run dev decode "PASTE_ENCODED_TEXT" "mypassword"
 
 ---
 
-## 🔒 Security
+## 📸 Output Demo
 
-GhostInk uses:
-- AES-256 encryption
-- Password-derived keys
-- Invisible Unicode encoding
+<img src="images/output.png" width="650"/>
 
 ---
 
-## 📌 Example
+## 🔒 Security
 
-Visible Text:
-
-```txt
-Hello Friend!
-```
-
-Hidden Secret:
-
-```txt
-Meeting at 10 PM
-```
-
-Output still looks like:
-
-```txt
-Hello Friend!
-```
-
-But secretly contains hidden encrypted data.
+- AES-256 encryption  
+- Password-derived keys  
+- Invisible Unicode encoding  
 
 ---
 
 ## 🎯 Objective
 
-This project demonstrates:
-- Text steganography
-- Unicode encoding
-- Secure hidden communication
-- Password-based encryption
+- Text steganography  
+- Data hiding techniques  
+- Secure encrypted communication  
+
+---
+
+## 📌 Example
+
+**Visible Text:**
+```
+Hello Friend!
+```
+
+**Hidden Secret:**
+```
+Meeting at 10 PM
+```
+
+**Final Output:**
+```
+Hello Friend!
+```
+
+But it secretly contains hidden encrypted data.
 
 ---
 

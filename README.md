@@ -81,7 +81,10 @@ npm run dev decode "PASTE_ENCODED_TEXT" "mypassword"
 
 ## 📸 Output Demo
 
-<img src="images/output.png" width="650"/>
+<img width="599" height="90" alt="Screenshot 2026-05-29 230703" src="https://github.com/user-attachments/assets/443f20a0-aba2-4b88-92da-a70a6aa18804" />
+<img width="650" height="70" alt="Screenshot 2026-05-29 230710" src="https://github.com/user-attachments/assets/c5b87484-2531-4ef0-9d0e-302f065b3ba6" />
+
+
 
 ---
 
